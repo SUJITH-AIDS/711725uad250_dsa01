@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:12:11Z",
+  "generated_at": "2026-12-16T05:12:44Z",
   "installation_id": "2c1e6fb0-53b4-4e90-9d13-7169bb70a42c",
   "integrity_flags": [],
-  "log_head_hash": "90364497ece33c45473cb706997c8204949590f62b9b09ac2c916ee4a277f067",
-  "log_head_seq": 30,
-  "previous_commit": "b1f117db76839db42ee2f6b3bd0d6c34ac4a20cd",
-  "previous_snapshot_hash": "7a2ac6cc248048a6e2a779b1018709c3416c4b618590335d20dca90a7f30b6d6",
+  "log_head_hash": "6deca2a59e4e736982f9881dde6b74374e398da958d1541c92d4c31407e94336",
+  "log_head_seq": 32,
+  "previous_commit": "daff18ecc310b417a43a6d04e50b91f6b32250c0",
+  "previous_snapshot_hash": "c67a4a0097ccf032b6d98f68f1fa2c6b27fb8f0c60273e8984b25869de3bd21d",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7286b148-394e-4c84-aced-3121ac245a4d",
+  "snapshot_id": "1a1c6c77-d9d9-405a-ae17-0a7239d78e4c",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -204,7 +204,7 @@
           },
           {
             "activity_id": "m2-palindrome-cleanup",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -222,9 +222,12 @@
           },
           {
             "activity_id": "m2-valid-palindrome",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-window-clues",
@@ -233,7 +236,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -607,12 +610,13 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 93
+    "xp_total": 101
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
     "work/m1-big-o-hashing/m1-fix-duplicate.py",
     "work/m1-big-o-hashing/m1-two-sum.py",
-    "work/m1-big-o-hashing/m1-valid-anagram.py"
+    "work/m1-big-o-hashing/m1-valid-anagram.py",
+    "work/m2-pointers-window/m2-valid-palindrome.py"
   ]
 }
